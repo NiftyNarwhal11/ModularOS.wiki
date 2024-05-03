@@ -3,10 +3,13 @@ To get started using ModularOS, please download the Installer.lua file to a Comp
 > [!CAUTION]
 > Make sure to delete autoupdate section of startup script on old installations because only with installer will it ask you weather or not to auto update!
 ```mermaid
-graph TD;
-GitHub --> |Download Installer| Installer;
-Github --> |Download Release| Installed;
+flowchart TD;
+GitHub -->
+|Download Installer| Installer
+GitHub -->
+|Download Release| Downloaded
 Installer --> |Run Installer| Installed
+Downloaded --> |Extract Release| Installed
 ```
 
 #Installing Specific Versions of ModularOS
