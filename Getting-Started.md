@@ -39,7 +39,7 @@ Downloaded --> |Extract Release| Installed
 ```
 
 # Installing Specific Versions of ModularOS
-To install a specific version of Modular OS you download a release of the version you want then import all the contents of the ModularOS folder to the computer by using the CraftOS program `import`, make sure to select all contents of the ModularOS folder and not the ModularOS folder itself
+To install a specific version of Modular OS you download a release of the version you want then import all the contents of the ModularOS folder to the computer by using the CraftOS program `import`, make sure to select all contents of the ModularOS folder and not the ModularOS folder itself.
 
 
 # Installing Modules
