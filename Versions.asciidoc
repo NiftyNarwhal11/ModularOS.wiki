@@ -1,2 +1,6 @@
-# New Features
+# v1.0.7
+## New Features
+Fixed startup script so it gets latest version from github repo.
+# v1.0.0
+## New Features
 Fixed the startup script not auto installing and instead throwing errors.
